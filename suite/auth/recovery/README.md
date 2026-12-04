@@ -1,7 +1,7 @@
 # Shared Melliti Nexus recovery candidate
 
 Source only. This page recovers the shared account used by CoParent,
-CleanRoutine, NexusConnect and NomadNest. A password change affects all four
+CleanRoutine, NexusConnect and MelliNest. A password change affects all four
 apps. It does not create a family, grant access to shared records, or change
 an app's sharing choice. Existing confirmation and email-code sign-in flows
 are unchanged.

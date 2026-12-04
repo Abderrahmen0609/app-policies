@@ -18,7 +18,7 @@ export async function mountRecovery({ document, window, history, publicKey = pub
     sent: 'If this email has a Melliti Nexus account, a recovery email will arrive. Open the latest link in this same browser. Keep this browser available.',
     handled: 'This recovery request is no longer pending here. Finish any password form already open in this browser before starting another request.',
     saving: 'Changing your password...',
-    complete: 'Your shared Melliti Nexus password has changed for CoParent, CleanRoutine, NexusConnect and NomadNest. Close this page and sign in to your app with your new password.',
+    complete: 'Your shared Melliti Nexus password has changed for CoParent, CleanRoutine, NexusConnect and MelliNest. Close this page and sign in to your app with your new password.',
     uncertain: 'The password change could not be confirmed. Try signing in to Melliti Nexus before requesting another recovery link. This page will not repeat the change.',
   };
   const errors = {

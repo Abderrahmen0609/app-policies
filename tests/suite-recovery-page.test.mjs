@@ -98,7 +98,7 @@ test('request and completion page clearly explain all four apps share this passw
   const html = await readFile(new URL('../suite/auth/recovery/index.html', import.meta.url), 'utf8');
   const notice = html.match(/<p class="shared-account"[^>]*>([\s\S]*?)<\/p>/)?.[1];
   assert.ok(notice);
-  for (const app of ['CoParent', 'CleanRoutine', 'NexusConnect', 'NomadNest']) assert.ok(notice.includes(app));
+  for (const app of ['CoParent', 'CleanRoutine', 'NexusConnect', 'MelliNest']) assert.ok(notice.includes(app));
   assert.match(notice, /Changing it here changes the password for all four apps/);
   assert.ok(html.indexOf('shared-account-notice') < html.indexOf('request-form'));
   assert.match(html, /connect-src https:\/\/tcyzzjhhvilcqzfbuwzk\.supabase\.co\/auth\/v1\//);
