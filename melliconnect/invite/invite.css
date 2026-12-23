@@ -17,13 +17,6 @@
   --back: #25386b;
   --art: #b6c8ff;
 }
-[data-kind="Wedding"] {
-  --primary: #93415c;
-  --accent: #86314d;
-  --pale: #fcebf0;
-  --back: #623548;
-  --art: #f4cbaa;
-}
 [data-kind="Custom"] {
   --primary: #654696;
   --accent: #5b4088;

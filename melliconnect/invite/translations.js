@@ -3,7 +3,7 @@
 const messages = {
   en: {
     invitation: "Invitation", language: "Language", details: "Event details", guest: "Invitation for",
-    Company: "Company event", Conference: "Conference", Wedding: "Wedding", Custom: "Event",
+    Company: "Company event", Conference: "Conference", Custom: "Custom event",
     local: "Your local time", where: "Location", agenda: "Agenda",
     reply: "Your reply", question: "Can you join us?", meal: "Meal preference (optional)",
     none: "No preference", yes: "Yes, get my QR pass", no: "I can’t attend",
@@ -26,7 +26,7 @@ const messages = {
   },
   fr: {
     invitation: "Invitation", language: "Langue", details: "Détails de l’événement", guest: "Invitation pour",
-    Company: "Événement d’entreprise", Conference: "Conférence", Wedding: "Mariage", Custom: "Événement",
+    Company: "Événement d’entreprise", Conference: "Conférence", Custom: "Événement personnalisé",
     local: "Votre heure locale", where: "Lieu", agenda: "Programme",
     reply: "Votre réponse", question: "Serez-vous des nôtres ?", meal: "Choix du repas (facultatif)",
     none: "Sans préférence", yes: "Oui, obtenir mon pass QR", no: "Je ne peux pas venir",
@@ -49,7 +49,7 @@ const messages = {
   },
   de: {
     invitation: "Einladung", language: "Sprache", details: "Informationen zur Veranstaltung", guest: "Einladung für",
-    Company: "Firmenveranstaltung", Conference: "Konferenz", Wedding: "Hochzeit", Custom: "Veranstaltung",
+    Company: "Firmenveranstaltung", Conference: "Konferenz", Custom: "Individuelle Veranstaltung",
     local: "Ihre Ortszeit", where: "Ort", agenda: "Programm",
     reply: "Ihre Antwort", question: "Sind Sie dabei?", meal: "Essenswunsch (optional)",
     none: "Keine Präferenz", yes: "Ja, QR-Ticket abrufen", no: "Ich kann nicht teilnehmen",
@@ -72,7 +72,7 @@ const messages = {
   },
   ar: {
     invitation: "دعوة", language: "اللغة", details: "تفاصيل الفعالية", guest: "دعوة إلى",
-    Company: "فعالية شركة", Conference: "مؤتمر", Wedding: "حفل زفاف", Custom: "فعالية",
+    Company: "فعالية شركة", Conference: "مؤتمر", Custom: "فعالية مخصصة",
     local: "توقيتك المحلي", where: "المكان", agenda: "البرنامج",
     reply: "ردّك", question: "هل يمكنك الحضور؟", meal: "اختيار الوجبة (اختياري)",
     none: "لا تفضيل", yes: "نعم، أريد رمز الدخول", no: "لا أستطيع الحضور",
@@ -95,7 +95,7 @@ const messages = {
   },
   ru: {
     invitation: "Приглашение", language: "Язык", details: "О мероприятии", guest: "Приглашение для",
-    Company: "Корпоративное мероприятие", Conference: "Конференция", Wedding: "Свадьба", Custom: "Мероприятие",
+    Company: "Корпоративное мероприятие", Conference: "Конференция", Custom: "Своё мероприятие",
     local: "Ваше местное время", where: "Место проведения", agenda: "Программа",
     reply: "Ваш ответ", question: "Сможете прийти?", meal: "Выбор блюда (необязательно)",
     none: "Нет предпочтений", yes: "Да, получить QR-код для входа", no: "Не смогу прийти",
@@ -118,7 +118,7 @@ const messages = {
   },
   it: {
     invitation: "Invito", language: "Lingua", details: "Dettagli dell’evento", guest: "Invito per",
-    Company: "Evento aziendale", Conference: "Conferenza", Wedding: "Matrimonio", Custom: "Evento",
+    Company: "Evento aziendale", Conference: "Conferenza", Custom: "Evento personalizzato",
     local: "La tua ora locale", where: "Luogo", agenda: "Programma",
     reply: "La tua risposta", question: "Ci sarai?", meal: "Scelta del pasto (facoltativa)",
     none: "Nessuna preferenza", yes: "Sì, ottieni il pass con codice QR", no: "Non posso partecipare",
@@ -141,7 +141,7 @@ const messages = {
   },
   es: {
     invitation: "Invitación", language: "Idioma", details: "Detalles del evento", guest: "Invitación para",
-    Company: "Evento de empresa", Conference: "Conferencia", Wedding: "Boda", Custom: "Evento",
+    Company: "Evento de empresa", Conference: "Conferencia", Custom: "Evento personalizado",
     local: "Tu hora local", where: "Lugar", agenda: "Programa",
     reply: "Tu respuesta", question: "¿Puedes acompañarnos?", meal: "Preferencia de comida (opcional)",
     none: "Sin preferencia", yes: "Sí, obtener mi pase con código QR", no: "No puedo asistir",
@@ -164,7 +164,7 @@ const messages = {
   },
   pl: {
     invitation: "Zaproszenie", language: "Język", details: "Szczegóły wydarzenia", guest: "Zaproszenie dla",
-    Company: "Wydarzenie firmowe", Conference: "Konferencja", Wedding: "Ślub", Custom: "Wydarzenie",
+    Company: "Wydarzenie firmowe", Conference: "Konferencja", Custom: "Własne wydarzenie",
     local: "Twój czas lokalny", where: "Miejsce", agenda: "Program",
     reply: "Twoja odpowiedź", question: "Czy do nas dołączysz?", meal: "Wybór posiłku (opcjonalnie)",
     none: "Bez preferencji", yes: "Tak, pobierz bilet z kodem QR", no: "Nie mogę przyjść",
@@ -187,7 +187,7 @@ const messages = {
   },
   cs: {
     invitation: "Pozvánka", language: "Jazyk", details: "Podrobnosti o akci", guest: "Pozvánka pro",
-    Company: "Firemní akce", Conference: "Konference", Wedding: "Svatba", Custom: "Akce",
+    Company: "Firemní akce", Conference: "Konference", Custom: "Vlastní akce",
     local: "Váš místní čas", where: "Místo konání", agenda: "Program",
     reply: "Vaše odpověď", question: "Přijdete?", meal: "Výběr jídla (volitelné)",
     none: "Bez preference", yes: "Ano, získat vstupenku s QR kódem", no: "Nemohu přijít",
@@ -210,7 +210,7 @@ const messages = {
   },
   nl: {
     invitation: "Uitnodiging", language: "Taal", details: "Gegevens van het evenement", guest: "Uitnodiging voor",
-    Company: "Bedrijfsevenement", Conference: "Conferentie", Wedding: "Bruiloft", Custom: "Evenement",
+    Company: "Bedrijfsevenement", Conference: "Conferentie", Custom: "Eigen evenement",
     local: "Je lokale tijd", where: "Locatie", agenda: "Programma",
     reply: "Je antwoord", question: "Ben je erbij?", meal: "Maaltijdkeuze (optioneel)",
     none: "Geen voorkeur", yes: "Ja, geef me mijn QR-ticket", no: "Ik kan niet komen",
@@ -233,7 +233,7 @@ const messages = {
   },
   pt: {
     invitation: "Convite", language: "Idioma", details: "Detalhes do evento", guest: "Convite para",
-    Company: "Evento empresarial", Conference: "Conferência", Wedding: "Casamento", Custom: "Evento",
+    Company: "Evento empresarial", Conference: "Conferência", Custom: "Evento personalizado",
     local: "Hora local", where: "Local", agenda: "Programa",
     reply: "A sua resposta", question: "Pode participar?", meal: "Escolha da refeição (opcional)",
     none: "Sem preferência", yes: "Sim, obter o passe com código QR", no: "Não posso participar",
@@ -256,7 +256,7 @@ const messages = {
   },
   sk: {
     invitation: "Pozvánka", language: "Jazyk", details: "Podrobnosti o podujatí", guest: "Pozvánka pre",
-    Company: "Firemné podujatie", Conference: "Konferencia", Wedding: "Svadba", Custom: "Podujatie",
+    Company: "Firemné podujatie", Conference: "Konferencia", Custom: "Vlastné podujatie",
     local: "Váš miestny čas", where: "Miesto konania", agenda: "Program",
     reply: "Vaša odpoveď", question: "Prídete?", meal: "Výber jedla (nepovinné)",
     none: "Bez preferencie", yes: "Áno, získať vstupenku s QR kódom", no: "Nemôžem prísť",
@@ -279,7 +279,7 @@ const messages = {
   },
   ro: {
     invitation: "Invitație", language: "Limbă", details: "Detaliile evenimentului", guest: "Invitație pentru",
-    Company: "Eveniment de firmă", Conference: "Conferință", Wedding: "Nuntă", Custom: "Eveniment",
+    Company: "Eveniment de firmă", Conference: "Conferință", Custom: "Eveniment personalizat",
     local: "Ora ta locală", where: "Locul evenimentului", agenda: "Program",
     reply: "Răspunsul tău", question: "Poți veni?", meal: "Preferințe pentru masă (opțional)",
     none: "Fără preferințe", yes: "Da, vreau biletul cu cod QR", no: "Nu pot veni",
@@ -302,7 +302,7 @@ const messages = {
   },
   hu: {
     invitation: "Meghívó", language: "Nyelv", details: "Az esemény részletei", guest: "Meghívott vendég",
-    Company: "Céges rendezvény", Conference: "Konferencia", Wedding: "Esküvő", Custom: "Esemény",
+    Company: "Céges rendezvény", Conference: "Konferencia", Custom: "Egyéni esemény",
     local: "Helyi idő szerint", where: "Helyszín", agenda: "Program",
     reply: "A válaszod", question: "El tudsz jönni?", meal: "Ételválasztás (nem kötelező)",
     none: "Nincs külön kérésem", yes: "Igen, kérem a QR-kódos belépőt", no: "Nem tudok eljönni",
@@ -325,7 +325,7 @@ const messages = {
   },
   bg: {
     invitation: "Покана", language: "Език", details: "Подробности за събитието", guest: "Покана за",
-    Company: "Фирмено събитие", Conference: "Конференция", Wedding: "Сватба", Custom: "Събитие",
+    Company: "Фирмено събитие", Conference: "Конференция", Custom: "Персонализирано събитие",
     local: "Вашето местно време", where: "Място на провеждане", agenda: "Програма",
     reply: "Вашият отговор", question: "Ще можете ли да дойдете?", meal: "Избор на ястие (по желание)",
     none: "Без предпочитания", yes: "Да, искам билет с QR код", no: "Не мога да дойда",
@@ -348,7 +348,7 @@ const messages = {
   },
   tr: {
     invitation: "Davetiye", language: "Dil", details: "Etkinlik ayrıntıları", guest: "Davetli",
-    Company: "Şirket etkinliği", Conference: "Konferans", Wedding: "Düğün", Custom: "Etkinlik",
+    Company: "Şirket etkinliği", Conference: "Konferans", Custom: "Özel etkinlik",
     local: "Yerel saatiniz", where: "Konum", agenda: "Program",
     reply: "Yanıtınız", question: "Bize katılabilir misiniz?", meal: "Yemek tercihi (isteğe bağlı)",
     none: "Tercihim yok", yes: "Evet, QR kodlu biletimi al", no: "Katılamıyorum",

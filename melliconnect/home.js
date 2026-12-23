@@ -12,10 +12,9 @@ const zoom = document.querySelector('dialog');
 document.querySelector('#enlarge').addEventListener('click', () => zoom.showModal());
 document.querySelector('#close-qr').addEventListener('click', () => zoom.close());
 const demos = [
-  ['Team planning day', 'Room B', '09:00 Welcome coffee', '10:00 Planning workshop', '12:30 Team lunch'],
-  ['Djerba Tech Forum', 'Expo Hall', '09:30 Registration', '10:00 Opening talk', '13:00 Lunch & networking'],
-  ['Leila & Adam', 'Garden Terrace', '17:30 Welcome drinks', '18:00 Wedding ceremony', '20:00 Dinner & dancing'],
-  ['Community garden day', 'Community garden', '10:00 Welcome', '10:30 Planting workshop', '12:00 Lunch together']
+  ['company', 15, 'Team planning day', 'Room B', '09:00 Welcome coffee', '10:00 Planning workshop', '12:30 Team lunch'],
+  ['conference', 16, 'Djerba Tech Forum', 'Expo Hall', '09:30 Registration', '10:00 Opening talk', '13:00 Lunch & networking'],
+  ['custom', 18, 'Community garden day', 'Community garden', '10:00 Welcome', '10:30 Planting workshop', '12:00 Lunch together']
 ];
 function onSelect(selector, update) {
   const buttons = document.querySelectorAll(selector);
@@ -28,8 +27,8 @@ function onSelect(selector, update) {
 }
 onSelect('.palette button', (_,button) => {card.className = 'sample ' + button.className;});
 onSelect('.examples button', index => {
-  const [title,place,...items] = demos[index];
-  document.getElementById('day').textContent = 15 + index;
+  const [kind,day,title,place,...items] = demos[index];
+  document.getElementById('day').textContent = day;
   document.getElementById('title').textContent = title;
   document.getElementById('venue').textContent = 'Djerba · ' + place;
   document.querySelectorAll('#agenda p').forEach((row,i) => {
@@ -37,5 +36,5 @@ onSelect('.examples button', index => {
     name.textContent = items[i].slice(6);
     row.replaceChildren(items[i].slice(0,5),name);
   });
-  document.querySelector('.eventtext a').href = 'events-demo.html#' + ['company','conference','wedding','custom'][index];
+  document.querySelector('.eventtext a').href = 'events-demo.html#' + kind;
 });

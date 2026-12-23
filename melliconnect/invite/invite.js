@@ -56,7 +56,8 @@
   }
 
   function renderDetails() {
-    const kind = ["Company", "Conference", "Wedding"].includes(guest.kind) ? guest.kind : "Custom";
+    // Older invitations keep their original details and use the Custom presentation.
+    const kind = ["Company", "Conference"].includes(guest.kind) ? guest.kind : "Custom";
     document.body.dataset.kind = kind;
     text("kind", messages[lang][kind]);
     for (const field of ["title", "name", "venue", "description"]) text(field, guest[field]);

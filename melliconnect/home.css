@@ -121,4 +121,4 @@ nav{display:none}.btn.small{font-size:13px;padding:8px 11px}
 .example{padding:5%;border-radius:22px}.invite{padding:6%}
 footer span{width:100%}
 }
-@media(max-width:372px){.examples{display:grid;grid-template-columns:1fr 1fr;gap:4px}.palette span{display:none}}
+@media(max-width:372px){.palette span{display:none}}
