@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Design your digital business card, exchange contacts with a QR code and organize your next gathering with MelliConnect.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>MelliConnect • Digital business cards and events</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="home.css">
+  <script defer src="invite/vendor/qrcode.js"></script>
+  <script defer src="home.js"></script>
+</head>
+<body>
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img alt="" src="assets/logo.png" width="38" height="38">MelliConnect</a>
+    <nav aria-label="Main"><a href="#cards">Cards</a><a href="#events">Events</a><a href="#pricing">Pricing</a><a href="#questions">FAQ</a></nav>
+    <a class="btn small" href="https://play.google.com/store/apps/details?id=com.mellitinexus.nexusconnect">Get the app <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+<section class="wrap hero" id="cards">
+  <div class="intro">
+    <p class="eyebrow"><span></span>Digital business cards</p>
+    <h1>Meet someone.<br><em>Stay in touch.</em></h1>
+    <p class="lead">Design a card that feels like you. Show your QR code and let someone save your details straight to their phone.</p>
+    <div class="actions">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mellitinexus.nexusconnect"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Get it on Google Play</a>
+      <a class="link" href="#events">Explore events ↓</a>
+    </div>
+    <small>Save up to 10 cards free. Share yours as often as you like.</small>
+  </div>
+  <div class="studio">
+    <div class="sample" id="sample">
+      <div class="face">
+        <div class="identity"><svg viewBox="0 0 40 30" aria-hidden="true" fill="currentColor"><path d="M0 26 15 1h8L8 26zm13 0L28 1h8L21 26zm13 0 7-12 7 12z"/></svg>STUDIO NORTH</div>
+        <div><strong>Alex Taylor</strong><p>Creative director</p></div>
+        <span>alex@example.com</span>
+      </div>
+      <button id="enlarge" aria-label="Enlarge sample QR code" aria-haspopup="dialog">
+        <img id="sample-qr" width="160" height="160" alt="Contact QR for the fictional Alex Taylor">
+      </button>
+    </div>
+    <div class="palette" role="group" aria-label="Sample card color">
+      <span>Try a color</span>
+      <button type="button" class="pine" aria-pressed="true" aria-label="Pine"></button>
+      <button type="button" class="blue" aria-pressed="false" aria-label="Indigo"></button>
+      <button type="button" class="rust" aria-pressed="false" aria-label="Terracotta"></button>
+      <button type="button" class="ink" aria-pressed="false" aria-label="Midnight"></button>
+    </div>
+    <a class="download" href="assets/sample.vcf" download="Alex-Taylor-example.vcf">Download sample contact (.vcf)</a>
+    <dialog aria-labelledby="sample-title">
+      <h2 id="sample-title">Sample contact</h2>
+      <p>Scan to preview Alex Taylor’s fictional business card.</p>
+      <img id="full-qr" alt="Alex Taylor sample contact code">
+      <button id="close-qr" class="btn">Close</button>
+    </dialog>
+  </div>
+</section>
+<div class="light">
+  <section class="wrap features" aria-label="Card tools">
+    <article><span class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><circle cx="8" cy="11" r="2"/><path d="M5 16q3-4 6 0m3-6h5m-5 4h3"/></svg></span><h2>Make it yours</h2><p>Choose a style, add your logo and decide which details appear in your QR code and contact file.</p></article>
+    <article><span class="icon"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6M2 12h20M7 8h10M7 16h6"/></svg></span><h2>Scan a paper card</h2><p>Capture the details with your camera, check the text and save the contact under a category you choose.</p></article>
+    <article><span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 10h18m-13 5 3 3 5-5"/></svg></span><h2>Plan a follow-up</h2><p>Keep a note of where you met and pick a day to get back in touch.</p></article>
+  </section>
+</div>
+<section id="events" class="wrap events">
+  <div class="eventtext">
+    <p class="eyebrow"><span></span>Event organizer preview</p>
+    <h2>One invitation.<br>One guest pass.</h2>
+    <p>Share a private link. Your guest can see the schedule, choose a meal and confirm attendance in a browser. At the door, scan their personal QR pass.</p>
+    <a class="btn" href="events-demo.html">Try the event demo <span aria-hidden="true">→</span></a>
+    <small>Try both sides with sample guests. No invitations are sent.</small>
+  </div>
+  <div class="example">
+    <div class="examples" role="group" aria-label="Event examples">
+      <button aria-pressed="true">Company</button><button aria-pressed="false">Conference</button><button aria-pressed="false">Wedding</button><button aria-pressed="false">Custom</button>
+    </div>
+    <div class="invite" aria-live="polite">
+      <div class="date"><b id="day">15</b>APR</div>
+      <h3 id="title">Team planning day</h3>
+      <p id="venue">Djerba · Room B</p>
+      <div id="agenda"><p>09:00 <b>Welcome coffee</b></p><p>10:00 <b>Planning workshop</b></p><p>12:30 <b>Team lunch</b></p></div>
+    </div>
+  </div>
+</section>
+<section class="wrap pricing" id="pricing" aria-labelledby="pricing-title">
+  <div>
+    <p class="eyebrow"><span></span>Planned rates</p>
+    <h2 id="pricing-title">Event pricing</h2>
+    <p>The organizer trial is free and limited to 10 guests per event.</p>
+    <p>Paid plans for larger events and teams are still in development. Checkout is unavailable.</p>
+  </div>
+  <div>
+    <table aria-label="Planned prices for a single event">
+      <thead><tr><th scope="col">Guest limit</th><th scope="col">Price per event</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">10 guests</th><td>Free</td></tr>
+        <tr><th scope="row">50 guests</th><td>€4.99</td></tr>
+        <tr><th scope="row">150 guests</th><td>€14.99</td></tr>
+        <tr><th scope="row">500 guests</th><td>€29.99</td></tr>
+        <tr><th scope="row">2,000 guests</th><td>€79.99</td></tr>
+      </tbody>
+    </table>
+    <div class="company-plan">
+      <h3>Company</h3>
+      <strong>€49.99 per month</strong>
+      <p>For teams with multiple organizers.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap faq" id="questions">
+  <h2>Common questions</h2>
+  <details><summary>Does someone need MelliConnect to save my card?</summary><p>No. Share a contact file or let them scan your contact QR with a compatible camera. Try the sample card above.</p></details>
+  <details><summary>How many cards can I save?</summary><p>Start with 10 saved cards. The first one-time upgrade raises the limit to 70. A second upgrade unlocks unlimited cards. Your store shows the price before purchase.</p></details>
+  <details><summary>What stays private?</summary><p>Personal cards, saved contacts and personal event plans stay on your device unless you choose to share them. The organizer stores invitations online. <a href="#event-privacy">See how guest details are handled.</a></p></details>
+  <details><summary>Can I use the event organizer today?</summary><p>The public app includes personal event plans. The organizer is in testing. Explore the demo for company meetings, conferences, weddings or your own custom gathering.</p></details>
+</section>
+<section class="wrap event-privacy" id="event-privacy" aria-labelledby="privacy-title">
+  <h2 id="privacy-title">Event privacy</h2>
+  <h3>What the organizer sees</h3>
+  <p>For hosted events, MelliConnect stores event details, your name, any seat assignment, your reply, meal choice and check-in status online with Supabase. The organizer uses these details to manage attendance, plan meals and check guests in.</p>
+  <h3>Who can use your invitation</h3>
+  <p>Keep your link and QR pass private. Anyone with your link can see your invitation and, before check-in, change your reply or get your confirmed pass. The pass uses a separate code. Declining cancels it.</p>
+  <h3>How to remove your details</h3>
+  <p>Guest access closes when the event ends. Your record stays online until the organizer removes you, deletes the event or deletes their MelliConnect account. Ask the organizer to remove your entry. For help, <a href="mailto:contact@mellitinexus.com">contact support</a> without including your invitation link or pass.</p>
+</section>
+</main>
+<footer><div class="wrap bar"><span>© Melliti Nexus</span><a href="mailto:contact@mellitinexus.com">Contact support</a><a href="#event-privacy">Event privacy</a><a href="https://abderrahmen0609.github.io/app-policies/nexusconnect/">Privacy</a><a href="https://abderrahmen0609.github.io/app-policies/nexusconnect/delete/">Account deletion</a></div></footer>
+</body></html>

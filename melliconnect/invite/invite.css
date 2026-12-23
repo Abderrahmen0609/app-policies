@@ -1,0 +1,206 @@
+:root {
+  --ink: #152638;
+  --quiet: #506478;
+  --stroke: #dce5eb;
+  --primary: #087f75;
+  --accent: #076c65;
+  --pale: #e2f5ef;
+  --back: #07454b;
+  --art: #82e0c3;
+  --gap: 16px;
+  --pad: clamp(18px, 3vw, 26px);
+}
+[data-kind="Conference"] {
+  --primary: #4258ac;
+  --accent: #3a50a2;
+  --pale: #eaeeff;
+  --back: #25386b;
+  --art: #b6c8ff;
+}
+[data-kind="Wedding"] {
+  --primary: #93415c;
+  --accent: #86314d;
+  --pale: #fcebf0;
+  --back: #623548;
+  --art: #f4cbaa;
+}
+[data-kind="Custom"] {
+  --primary: #654696;
+  --accent: #5b4088;
+  --pale: #f1ebfc;
+  --back: #3f3058;
+  --art: #d4bdf7;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  background: #f4f7fa;
+  color: var(--ink);
+  font: 1rem/1.5 "Segoe UI", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.wrap { width: min(94%, 960px); margin-inline: auto }
+main { padding-block: clamp(16px, 3vw, 36px) 42px }
+svg {
+  width: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+header { background: white; border-bottom: 1px solid var(--stroke) }
+.bar, .brand, .locale { display: flex; align-items: center }
+.bar { justify-content: space-between; flex-wrap: wrap; column-gap: 8px; min-height: 66px }
+.brand { font-size: 1.2rem; font-weight: 700; gap: .55rem; letter-spacing: -.04em }
+.brand img { border-radius: 10px }
+.locale { color: var(--quiet); gap: 5px }
+.locale svg { width: 17px }
+.locale select { font-size: .9rem; color: inherit; border: 0; padding: 2px }
+h1, h2, p, dl, dd, ol { margin: 0 }
+h1, h2 { line-height: 1.18; letter-spacing: -.035em; text-wrap: balance }
+h1 { font-size: clamp(1.75rem, 4vw, 2.55rem) }
+h2 { font-size: 1.42rem; margin-block: 4px 16px }
+p { color: var(--quiet) }
+p:empty, dl:empty { display: none }
+.strong { color: var(--ink); font-weight: 650; font-size: 1.06rem }
+.small { font-size: .86rem; line-height: 1.45 }
+.label {
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+:lang(ar) { letter-spacing: normal }
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--back);
+  color: white;
+  padding: clamp(20px, 4vw, 32px);
+  margin-bottom: var(--gap);
+}
+.hero-text { position: relative; width: 65% }
+.hero .label { color: var(--art) }
+.hero h1 { margin-block: 6px 12px; text-align: match-parent }
+.hero p { color: white; font-size: .97rem }
+.hero bdi { font-weight: 650 }
+.art {
+  position: absolute;
+  width: 38%;
+  max-width: 310px;
+  inset-inline-end: -1%;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--art);
+}
+.ticket { fill: var(--back) }
+.grid { display: grid; gap: var(--gap); grid-template-columns: minmax(0, 1fr) }
+.panel {
+  background: white;
+  padding: var(--pad);
+  border-radius: 20px;
+  border: 1px solid var(--stroke);
+  box-shadow: 0 4px 14px #1f344b04;
+  min-width: 0;
+}
+.fact { display: flex; gap: 14px; align-items: start }
+.fact + .fact { margin-top: 20px }
+.fact svg {
+  background: var(--pale);
+  color: var(--accent);
+  width: 42px;
+  padding: 10px;
+  border-radius: 13px;
+}
+.fact p + p { margin-top: 2px }
+#description, .privacy { margin-top: 20px; padding-top: 17px; border-top: 1px solid var(--stroke) }
+#description, #venue, li span { white-space: pre-line; unicode-bidi: plaintext }
+.privacy { display: flex; gap: 8px; align-items: start }
+.privacy svg { width: 16px; margin-top: 2px }
+button, select {
+  display: block;
+  background: white;
+  font: inherit;
+  color: var(--ink);
+  border-radius: 12px;
+  min-height: 46px;
+  cursor: pointer;
+}
+button {
+  background: var(--primary);
+  color: white;
+  border: 0;
+  padding: 11px 15px;
+  font-weight: 650;
+  width: 100%;
+  margin-top: 12px;
+}
+.secondary { background: var(--pale); color: var(--accent) }
+.link { background: transparent; color: var(--accent); margin-top: 2px }
+button:hover:not(:disabled) { filter: brightness(.92) }
+:disabled { cursor: progress; opacity: .66 }
+:focus-visible { outline: 3px solid #9a5c00; outline-offset: 3px }
+[tabindex="-1"]:focus { outline: none }
+#choices { margin-block: 18px }
+#choices label { display: block; font-size: .95rem; font-weight: 600 }
+#meal { margin-top: 6px; width: 100%; padding: 9px; border: 1px solid #aebfcd }
+#ticket {
+  border-radius: 14px;
+  text-align: center;
+  border: 1px dashed #9cb1be;
+  padding: 8px 8px 14px;
+}
+canvas {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+dl > div { display: flex; gap: 16px; justify-content: space-between; padding-block: 10px }
+dl > div + div:not([hidden]) { border-top: 1px solid var(--stroke) }
+dt { color: var(--quiet) }
+dd { font-weight: 650; text-align: end }
+ol { list-style: none; padding: 0 }
+li { position: relative; padding-inline-start: 24px; padding-bottom: 12px }
+li:last-child { padding-bottom: 0 }
+li::before, li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 4px;
+  background: var(--accent);
+}
+li::before { width: 8px; height: 8px; top: .55em; border-radius: 50% }
+li:not(:last-child)::after { width: 2px; inset-inline-start: 7px; top: 1.25em; bottom: -.25em; opacity: .18 }
+.error { margin-top: 12px; color: #962c36 }
+.notice { max-width: 510px; margin: 6vh auto; text-align: center }
+.notice svg { color: var(--accent); width: 40px }
+.notice h1 { font-size: 1.65rem; margin-block: 12px }
+.notice button { margin-top: 22px }
+@media (max-width: 360px) {
+  .locale svg { display: none }
+  .brand { font-size: 1.04rem }
+  .brand img { width: 30px; height: 30px }
+  .hero-text { width: 69% }
+  .art { width: 34% }
+}
+@media (min-width: 720px) {
+  :root { --gap: 20px }
+  .hero-text { width: 64% }
+  .art { inset-inline-end: 0 }
+  .grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; grid-template-rows: auto 1fr }
+  .reply { grid-column: 2; grid-row: 1 / span 2 }
+  .agenda { grid-column: 1 }
+}

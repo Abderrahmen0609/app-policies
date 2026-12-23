@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://tcyzzjhhvilcqzfbuwzk.supabase.co/rest/v1/rpc/connect_guest; base-uri 'none'; form-action 'none'">
+  <title>Invitation · MelliConnect</title>
+  <link rel="icon" href="../assets/logo.png">
+  <link rel="stylesheet" href="invite.css">
+  <script defer src="vendor/qrcode.js"></script>
+  <script defer src="translations.js"></script>
+  <script defer src="invite.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand" dir="ltr">
+        <img src="../assets/logo.png" height="36" width="36" alt="">MelliConnect
+      </div>
+      <label class="locale">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/>
+          <path d="M2.5 12h19"/>
+        </svg>
+        <span class="sr" data-label="language">Language</span>
+        <select id="language" dir="ltr">
+          <option value="en" lang="en">English</option>
+          <option value="fr" lang="fr">Français</option>
+          <option value="de" lang="de">Deutsch</option>
+          <option value="ar" lang="ar" dir="rtl">العربية</option>
+          <option value="ru" lang="ru">Русский</option>
+          <option value="it" lang="it">Italiano</option>
+          <option value="es" lang="es">Español</option>
+          <option value="pl" lang="pl">Polski</option>
+          <option value="cs" lang="cs">Čeština</option>
+          <option value="nl" lang="nl">Nederlands</option>
+          <option value="pt" lang="pt">Português</option>
+          <option value="sk" lang="sk">Slovenčina</option>
+          <option value="ro" lang="ro">Română</option>
+          <option value="hu" lang="hu">Magyar</option>
+          <option value="bg" lang="bg">Български</option>
+          <option value="tr" lang="tr">Türkçe</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to open your private invitation.</noscript>
+    <section class="panel notice" id="notice" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>
+      </svg>
+      <h1 id="notice-title" tabindex="-1"></h1>
+      <p id="notice-text" role="status"></p>
+      <button id="retry" data-label="retry" hidden></button>
+    </section>
+    <article id="invitation" hidden>
+      <div class="hero">
+        <svg class="art" viewBox="0 0 320 210" aria-hidden="true">
+          <g opacity=".17" stroke="currentColor">
+            <circle cx="168" cy="110" r="103"/><circle cx="168" cy="110" r="122"/>
+            <circle cx="168" cy="110" r="141"/>
+          </g>
+          <g transform="rotate(-13 168 106)" stroke="currentColor" stroke-width="2.7">
+            <path class="ticket" d="M93 50h150q13 0 13 13v32a11 11 0 0 0 0 22v31q0 13-13 13H93q-13 0-13-13v-31a11 11 0 0 0 0-22V63q0-13 13-13Z"/>
+            <path d="M201 51v109" stroke-dasharray="3 7"/>
+            <path d="M104 117h75m-75 17h48m64-51v46m7-46v46m10-46v46m6-46v46"/>
+            <path d="m106 86 8 8 17-18"/>
+          </g>
+          <path fill="currentColor" d="m64 32 4 11 11 4-11 4-4 11-4-11-11-4 11-4Zm208 106 5 13 13 5-13 5-5 13-5-13-13-5 13-5Zm-211 1 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>
+        </svg>
+        <div class="hero-text">
+          <span class="label" id="kind"></span>
+          <h1 id="title" dir="auto"></h1>
+          <p><span data-label="guest"></span> <bdi id="name"></bdi></p>
+        </div>
+      </div>
+      <div class="grid">
+        <section class="panel details">
+          <h2 class="sr" data-label="details"></h2>
+          <div class="fact">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M7 14h2m4 0h2m-8 3h2"/>
+            </svg>
+            <div>
+              <p class="strong" id="date"></p>
+              <p id="time"></p>
+              <p class="small"><span data-label="local"></span> · <bdi id="zone"></bdi></p>
+            </div>
+          </div>
+          <div class="fact" id="place">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.5 10a7.5 7.5 0 0 1 15 0c0 5-7.5 12-7.5 12S4.5 15 4.5 10Z"/>
+              <circle cx="12" cy="10" r="2.7"/>
+            </svg>
+            <div><p class="strong" data-label="where"></p><p id="venue" dir="auto"></p></div>
+          </div>
+          <p id="description" dir="auto"></p>
+        </section>
+        <section class="panel reply" aria-labelledby="reply-title">
+          <span class="label" id="status"></span>
+          <h2 tabindex="-1" id="reply-title"></h2>
+          <div id="actions">
+            <div id="choices">
+              <label for="meal" data-label="meal"></label>
+              <select id="meal"></select>
+            </div>
+            <button id="yes" data-label="yes"></button>
+            <button class="secondary" id="no" data-label="no"></button>
+            <button class="link" id="cancel" data-label="cancel" hidden></button>
+          </div>
+          <div id="result" hidden>
+            <div id="ticket" hidden>
+              <canvas id="qr" role="img"></canvas>
+              <p class="small" id="instructions"></p>
+            </div>
+            <p id="summary"></p>
+            <dl>
+              <div id="assigned"><dt data-label="seat"></dt><dd id="seat" dir="auto"></dd></div>
+              <div id="selected"><dt data-label="selection"></dt><dd id="choice" dir="auto"></dd></div>
+            </dl>
+            <button id="change" class="secondary" data-label="change"></button>
+          </div>
+          <p class="error" id="error" role="alert"></p>
+          <p class="privacy small">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/>
+            </svg>
+            <span data-label="privacy"></span>
+          </p>
+        </section>
+        <section class="panel agenda" id="plan">
+          <h2 data-label="agenda"></h2>
+          <ol id="agenda"></ol>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
